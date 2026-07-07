@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="index, follow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Grams to Tola Converter – Fast & Accurate Weight Conversion Tool</title>
+
+<meta name="description" content="Convert grams to tola instantly with our free and accurate Grams to Tola Converter. Perfect for gold, silver, jewelry, and precious metal weight calculations.">
+
+<meta name="keywords" content="grams to tola, gram to tola, grams to tola converter, gold weight converter, tola converter">
+
+<meta name="author" content="Grams to Tola">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f7f9fc;
+color:#333;
+line-height:1.8;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+img{
+max-width:100%;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#fff;
+box-shadow:0 4px 20px rgba(0,0,0,.08);
+z-index:999;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+color:#0f766e;
+}
+
+.logo span{
+color:#f59e0b;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li a{
+font-weight:600;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#0f766e;
+}
+
+.btn{
+display:inline-block;
+padding:13px 30px;
+background:#0f766e;
+color:#fff;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+background:#115e59;
+transform:translateY(-2px);
+}
+
+/* HERO */
+
+.hero{
+
+padding:170px 0 110px;
+
+background:
+linear-gradient(rgba(10,20,40,.75),
+rgba(10,20,40,.75)),
+url('https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80');
+
+background-size:cover;
+background-position:center;
+
+color:#fff;
+
+}
+
+.hero-content{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+
+gap:50px;
+
+align-items:center;
+
+}
+
+.hero h1{
+
+font-size:50px;
+
+line-height:1.2;
+
+margin-bottom:25px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+margin-bottom:35px;
+
+opacity:.95;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+}
+
+.btn-secondary{
+
+background:#f59e0b;
+
+}
+
+.btn-secondary:hover{
+
+background:#d97706;
+
+}
+
+.hero-card{
+
+background:#fff;
+
+color:#333;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+
+}
+
+.hero-card h3{
+
+margin-bottom:20px;
+
+font-size:28px;
+
+text-align:center;
+
+color:#0f766e;
+
+}
+
+.hero-card input{
+
+width:100%;
+
+padding:15px;
+
+border:2px solid #ddd;
+
+border-radius:10px;
+
+font-size:18px;
+
+margin-bottom:20px;
+
+outline:none;
+
+}
+
+.hero-card input:focus{
+
+border-color:#0f766e;
+
+}
+
+.hero-card button{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+background:#0f766e;
+
+color:#fff;
+
+font-size:18px;
+
+font-weight:700;
+
+border-radius:10px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.hero-card button:hover{
+
+background:#115e59;
+
+}
+
+.result{
+
+margin-top:20px;
+
+background:#f3f4f6;
+
+padding:20px;
+
+border-radius:10px;
+
+text-align:center;
+
+font-size:22px;
+
+font-weight:700;
+
+color:#0f766e;
+
+}
+
+/* SECTION */
+
+section{
+
+padding:90px 0;
+
+}
+
+.section-title{
+
+font-size:40px;
+
+text-align:center;
+
+margin-bottom:20px;
+
+color:#0f766e;
+
+}
+
+.section-sub{
+
+max-width:850px;
+
+margin:auto;
+
+text-align:center;
+
+margin-bottom:60px;
+
+color:#555;
+
+}
+/* FEATURES */
+
+.features{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+margin-top:40px;
+
+}
+
+.feature{
+
+background:#fff;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+text-align:center;
+
+}
+
+.feature:hover{
+
+transform:translateY(-8px);
+
+}
+
+.feature i{
+
+font-size:45px;
+
+color:#0f766e;
+
+margin-bottom:20px;
+
+}
+
+.feature h3{
+
+margin-bottom:15px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#0f172a;
+
+color:#fff;
+
+padding:60px 0 30px;
+
+}
+
+.footer-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:40px;
+
+}
+
+.footer-grid h3{
+
+margin-bottom:20px;
+
+color:#fbbf24;
+
+}
+
+.footer-grid ul{
+
+list-style:none;
+
+}
+
+.footer-grid ul li{
+
+margin-bottom:12px;
+
+}
+
+.footer-bottom{
+
+margin-top:40px;
+
+padding-top:20px;
+
+border-top:1px solid rgba(255,255,255,.15);
+
+text-align:center;
+
+font-size:15px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.hero{
+
+padding-top:150px;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<div class="container navbar">
+
+<div class="logo">
+Grams<span>ToTola</span>
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#features">Features</a></li>
+
+<li><a href="#faq">FAQ</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<a href="#converter" class="btn">Convert Now</a>
+
+</div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+<div class="container hero-content">
+
+<div>
+
+<h1>
+Grams to Tola Converter – Fast & Accurate Weight Conversion Tool
+</h1>
+
+<p>
+
+Convert grams to tola instantly using our free online calculator.
+Perfect for gold, silver, jewelry, platinum and other precious metals.
+Get instant, accurate and reliable results in one click.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#converter" class="btn">
+Convert Now
+</a>
+
+<a href="#about" class="btn btn-secondary">
+Learn More
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-card" id="converter">
+
+<h3>Grams to Tola Calculator</h3>
+
+<input
+type="number"
+id="grams"
+placeholder="Enter Weight in Grams">
+
+<button onclick="convertTola()">
+
+Convert Now
+
+</button>
+
+<div class="result" id="result">
+
+Result Will Appear Here
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="section-title">
+
+Grams to Tola Converter
+
+</h2>
+
+<p class="section-sub">
+
+A Grams to Tola Converter is an essential tool for anyone who buys, sells, or works with gold, silver, jewelry, or other precious metals. While grams are the standard international unit of weight, tola is still widely used in Pakistan, India, Bangladesh, and Nepal. Our calculator helps you convert grams into tola instantly using the official conversion formula.
+
+</p>
+<!-- ================= INTRODUCTION ================= -->
+
+<div class="content-box">
+
+<h2>Introduction</h2>
+
+<p>
+A <strong>Grams to Tola Converter</strong> is an essential tool for anyone who buys, sells, or works with gold, silver, jewelry, or other precious metals. While grams are the standard international unit of weight, tola is still widely used in countries like Pakistan, India, Bangladesh, and Nepal. Converting grams into tola manually can sometimes lead to mistakes, especially when dealing with expensive items.
+</p>
+
+<p>
+Our free <strong>Grams to Tola Converter</strong> provides instant and accurate results in just one click. Simply enter the weight in grams, and the calculator will automatically convert it into tola using the standard conversion formula. Whether you are a jeweler, gold trader, investor, or customer, this tool saves time and ensures accurate calculations every time.
+</p>
+
+</div>
+
+<!-- ================= WHAT IS A GRAM ================= -->
+
+<div class="content-box">
+
+<h2>What Is a Gram?</h2>
+
+<p>
+A gram (g) is a metric unit of mass used worldwide for measuring lightweight objects. Gold, silver, medicines, food products, and jewelry are commonly measured in grams because it provides a precise and universally accepted standard.
+</p>
+
+<p>
+Most digital weighing scales display weight in grams because it is highly accurate and internationally recognized. Jewelers also use grams to measure precious metals before converting them into tola for local market pricing.
+</p>
+
+</div>
+
+<!-- ================= WHAT IS A TOLA ================= -->
+
+<div class="content-box">
+
+<h2>What Is a Tola?</h2>
+
+<p>
+A tola is a traditional unit of weight that has been used for centuries across South Asia. Even today, most jewelry shops and gold markets in Pakistan and India use tola when buying or selling precious metals.
+</p>
+
+<div style="background:#0f766e;color:#fff;padding:20px;border-radius:12px;margin:30px 0;text-align:center;font-size:28px;font-weight:700;">
+
+1 Tola = 11.6638038 Grams
+
+</div>
+
+<p>
+Knowing this conversion helps buyers and sellers avoid confusion and calculate the correct value of gold or silver. Accurate conversion is especially important when dealing with expensive jewelry or investment-grade precious metals.
+</p>
+
+</div>
+
+<!-- ================= FORMULA ================= -->
+
+<div class="content-box">
+
+<h2>How to Convert Grams to Tola</h2>
+
+<p>
+The conversion formula is simple and accurate.
+</p>
+
+<div style="background:#f3f4f6;border-left:6px solid #0f766e;padding:25px;border-radius:10px;margin:30px 0;">
+
+<h3 style="margin:0;color:#0f766e;">
+Tola = Grams ÷ 11.6638038
+</h3>
+
+</div>
+
+<h3>Examples</h3>
+
+<ul style="margin-left:25px;line-height:2;">
+
+<li><strong>10 Grams = 0.857 Tola</strong></li>
+
+<li><strong>20 Grams = 1.715 Tola</strong></li>
+
+<li><strong>50 Grams = 4.287 Tola</strong></li>
+
+<li><strong>100 Grams = 8.573 Tola</strong></li>
+
+</ul>
+
+<p>
+Using an online Grams to Tola Converter is much faster than calculating these values manually. It provides instant results and minimizes the chance of human error.
+</p>
+
+</div>
+
+<!-- END OF PART 2 -->
+<!-- ================= FEATURES SECTION ================= -->
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">
+Why Use Our Grams to Tola Converter?
+</h2>
+
+<p class="section-sub">
+Our Grams to Tola Converter is designed to make weight conversion quick, simple, and accurate. Whether you are calculating the weight of gold, silver, platinum, or jewelry, our tool delivers reliable results within seconds.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<i class="fas fa-bolt"></i>
+<h3>Instant Conversion</h3>
+<p>
+Get accurate grams to tola results instantly without waiting or performing manual calculations.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-calculator"></i>
+<h3>100% Accurate</h3>
+<p>
+Uses the standard conversion factor of 11.6638038 grams per tola for precise calculations.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-mobile-screen"></i>
+<h3>Mobile Friendly</h3>
+<p>
+Works perfectly on desktop, tablet, and mobile devices with a responsive design.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-gem"></i>
+<h3>Gold & Silver Ready</h3>
+<p>
+Perfect for gold, silver, platinum, jewelry, and other precious metal weight conversions.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-lock"></i>
+<h3>No Registration</h3>
+<p>
+No signup or login is required. Open the calculator and start converting immediately.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-clock"></i>
+<h3>Save Time</h3>
+<p>
+Avoid lengthy manual calculations and get instant results with one click.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHO CAN USE ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Who Can Use This Tool?
+</h2>
+
+<p class="section-sub">
+Anyone who needs accurate weight conversion between grams and tola can benefit from this calculator.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<i class="fas fa-ring"></i>
+<h3>Jewelry Shop Owners</h3>
+<p>
+Quickly convert gold and silver weight for customers with complete accuracy.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-coins"></i>
+<h3>Gold Buyers</h3>
+<p>
+Know the exact tola value before purchasing gold or precious metals.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-chart-line"></i>
+<h3>Gold Investors</h3>
+<p>
+Calculate investment weight accurately using the latest standard conversion.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-scale-balanced"></i>
+<h3>Silver Traders</h3>
+<p>
+Convert silver weight into tola quickly for trading and pricing purposes.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-user-graduate"></i>
+<h3>Students</h3>
+<p>
+Learn and understand grams to tola conversion using real-world examples.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-store"></i>
+<h3>Precious Metal Dealers</h3>
+<p>
+Useful for pawn shops, bullion dealers, and professional jewelers.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= BENEFITS ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Benefits of Using an Online Grams to Tola Converter
+</h2>
+
+<p class="section-sub">
+Instead of calculating manually, an online converter provides faster, more reliable, and error-free weight conversion.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<i class="fas fa-stopwatch"></i>
+<h3>Saves Time</h3>
+<p>
+Receive accurate results instantly without complex calculations.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-check-circle"></i>
+<h3>Eliminates Errors</h3>
+<p>
+Avoid mistakes that can affect the value of expensive gold and silver.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-globe"></i>
+<h3>Available Anytime</h3>
+<p>
+Use the calculator 24/7 from anywhere in the world.
+</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-laptop"></i>
+<h3>Works on Every Device</h3>
+<p>
+Compatible with desktops, tablets, and smartphones.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= CONVERSION TABLE ================= -->
+
+<section id="conversion-table">
+
+<div class="container">
+
+<h2 class="section-title">
+Common Grams to Tola Conversion Table
+</h2>
+
+<p class="section-sub">
+The table below shows some of the most commonly used grams to tola conversions for gold, silver, jewelry, and other precious metals.
+</p>
+
+<div style="overflow-x:auto;">
+
+<table style="width:100%;border-collapse:collapse;background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08);">
+
+<thead style="background:#0f766e;color:#fff;">
+
+<tr>
+
+<th style="padding:18px;">Grams</th>
+
+<th style="padding:18px;">Tola</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">1</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">0.086</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">5</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">0.429</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">10</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">0.857</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">20</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">1.715</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">25</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">2.144</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">50</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">4.287</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">75</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">6.430</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">100</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">8.573</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">250</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">21.433</td></tr>
+
+<tr><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">500</td><td style="padding:15px;border-bottom:1px solid #eee;text-align:center;">42.866</td></tr>
+
+<tr><td style="padding:15px;text-align:center;">1000</td><td style="padding:15px;text-align:center;">85.733</td></tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHY ACCURATE CONVERSION MATTERS ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Why Accurate Conversion Matters
+</h2>
+
+<p>
+Gold and silver prices are based on weight. Even a small mistake in conversion can result in a significant financial difference. Accurate weight calculations help buyers pay the correct amount and sellers receive the right value for their precious metals.
+</p>
+
+<p>
+Professional jewelers rely on accurate conversions every day to maintain trust and transparency with customers. Whether you are buying jewelry for personal use or investing in precious metals, using a reliable Grams to Tola Converter ensures confidence in every transaction.
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= TIPS ================= -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Tips for Accurate Weight Conversion
+</h2>
+
+<div class="features">
+
+<div class="feature">
+<i class="fas fa-check"></i>
+<h3>Use the Standard Formula</h3>
+<p>Always use the official conversion factor of 11.6638038 grams per tola.</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-keyboard"></i>
+<h3>Enter Correct Values</h3>
+<p>Double-check the entered weight before converting.</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-scale-balanced"></i>
+<h3>Use Digital Scales</h3>
+<p>Digital weighing scales provide more accurate readings than manual scales.</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-calculator"></i>
+<h3>Avoid Manual Calculation</h3>
+<p>Online calculators reduce mistakes and save valuable time.</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-shield-halved"></i>
+<h3>Choose Trusted Tools</h3>
+<p>Use a reliable converter whenever calculating expensive precious metals.</p>
+</div>
+
+<div class="feature">
+<i class="fas fa-bolt"></i>
+<h3>Instant Results</h3>
+<p>Modern online tools provide accurate results within seconds.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+
+<div class="feature" style="text-align:left;">
+
+<h3>How many grams are in one tola?</h3>
+
+<p>One tola equals <strong>11.6638038 grams</strong>.</p>
+
+<hr style="margin:20px 0;">
+
+<h3>How do I convert grams into tola?</h3>
+
+<p>Divide the number of grams by <strong>11.6638038</strong> or simply use our online calculator.</p>
+
+<hr style="margin:20px 0;">
+
+<h3>Is this converter accurate?</h3>
+
+<p>Yes. It uses the internationally accepted conversion formula for accurate results.</p>
+
+<hr style="margin:20px 0;">
+
+<h3>Can I use it for gold and silver?</h3>
+
+<p>Yes. It is suitable for gold, silver, platinum, jewelry, and other precious metals.</p>
+
+<hr style="margin:20px 0;">
+
+<h3>Is the converter free?</h3>
+
+<p>Yes. It is completely free and available 24/7.</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- =========================
+CONCLUSION
+========================= -->
+
+<section id="conclusion">
+
+<div class="container">
+
+<h2 class="section-title">
+Conclusion
+</h2>
+
+<p>
+The <strong>Grams to Tola Converter</strong> is a reliable, fast, and accurate tool for converting weight measurements used in the jewelry and precious metals industry. Whether you are purchasing gold, selling silver, investing in bullion, or simply checking weight values, this calculator helps you get precise results within seconds.
+</p>
+
+<p>
+Our converter follows the standard conversion formula and delivers accurate calculations every time. It is suitable for jewelers, traders, investors, students, and anyone who needs quick weight conversion.
+</p>
+
+<p>
+Use our free <strong>Grams to Tola Converter</strong> whenever you need instant grams-to-tola calculations and make every weight conversion simple, reliable, and error-free.
+</p>
+
+</div>
+
+</section>
+
+<!-- =========================
+FOOTER
+========================= -->
+
+<footer id="contact">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+
+<h3>Grams To Tola</h3>
+
+<p>
+The Grams to Tola Converter helps users convert grams into tola instantly using the standard conversion formula. It is ideal for gold, silver, jewelry, platinum, and other precious metal calculations.
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#features">Features</a></li>
+
+<li><a href="#conversion-table">Conversion Table</a></li>
+
+<li><a href="#faq">FAQ</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>Popular Searches</h3>
+
+<ul>
+
+<li>Grams to Tola</li>
+
+<li>Gram to Tola</li>
+
+<li>Gold Weight Converter</li>
+
+<li>Tola Calculator</li>
+
+<li>Gold Price Calculator</li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>Email : info@example.com</p>
+
+<p>Available 24/7</p>
+
+<p>Fast & Accurate Weight Conversion</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+© 2026 Grams To Tola. All Rights Reserved.
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<!-- =========================
+JAVASCRIPT
+========================= -->
+
+<script>
+
+function convertTola(){
+
+let grams = parseFloat(document.getElementById("grams").value);
+
+if(isNaN(grams)){
+
+document.getElementById("result").innerHTML="Please enter grams.";
+
+return;
+
+}
+
+let tola = grams / 11.6638038;
+
+document.getElementById("result").innerHTML =
+grams + " Grams = <br><strong>" + tola.toFixed(3) + " Tola</strong>";
+
+}
+
+</script>
+
+</body>
+</html>
